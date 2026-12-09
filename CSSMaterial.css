@@ -1,0 +1,218 @@
+@font-face {
+    font-family: zt-nature-bold;
+    src: url(Fonts/ZTNature-Bold.otf);
+}
+
+@font-face {
+    font-family: zt-nature-regular;
+    src: url(Fonts/ZTNature-Regular.otf);
+}
+
+@media only screen and (max-width: 900px) {
+    .PersonImg {
+    width: 100%    
+    }
+    header {
+       grid-area: 4;
+    }
+    .name {
+       grid-area: 4;
+    }
+    .link-container {
+       grid-area: 4;
+       flex-direction: column;
+        padding-top: 20px;
+        padding-bottom: 15px;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    .reglink {
+    display: flex;
+    flex-direction: column;
+    margin: -10px;
+    }
+    .desc {
+       grid-area: 4;
+       font-size: 15%;
+    }
+    .LogoRow {
+        flex-direction: column;
+    }
+    .softwareLogo {
+    width: 100%;
+    }
+    .GameRow {
+    flex-direction: column;
+    }
+}
+
+body {
+background-color: #002466;
+margin: 0;
+text-align: center;
+}
+
+header {
+background-color: #E67F00;
+padding: 20px;
+font-family: zt-nature-bold;
+}
+
+.name {
+color: #002466;
+font-size: 75px;
+font-family: zt-nature-bold;
+}
+
+.title {
+color: #E3E4E6;
+font-size: 44px;
+font-family: zt-nature-bold;
+}
+
+.bigtitle {
+color: #E3E4E6;
+font-size: 65px;
+font-family: zt-nature-bold;
+}
+
+.desc {
+color: #E3E4E6;
+font-size: 28px;
+padding-left: 100px;
+padding-right: 100px;
+font-family: zt-nature-regular;
+}
+
+.disclaimer {
+color: #E67F00;
+font-size: 14px;
+padding-left: 200px;
+padding-right: 200px;
+font-family: zt-nature-bold;
+}
+
+a {
+text-decoration: none;
+}
+
+.PersonImg {
+border-width: 10px;
+border-radius: 30px;
+max-width: 25%;
+clip-path: circle(50%);
+
+}
+
+a:hover {
+transition: 0.15s;
+font-family: zt-nature-bold;
+}
+
+.GameImg {
+border-radius: 10px;
+border-color:#E67F00;
+border-width: 15px;
+border-style: solid;
+}
+
+.reglink {
+color: #E67F00;
+background-color: #002466;
+padding-top: 15px;
+padding-bottom: 15px;
+padding-left: 50px;
+padding-right: 50px;
+text-decoration: none;
+font-size: 32px;
+border-radius: 10px;
+font-family: zt-nature-regular;
+}
+
+.contactlink {
+color: #E67F00;
+background-color: #002466;
+font-family: zt-nature-regular;
+padding-top: 10px;
+padding-bottom: 10px;
+padding-left: 30px;
+padding-right: 30px;
+text-decoration: none;
+font-size: 44px;
+border-radius: 10px;
+font-weight: bold;
+}
+
+.contactlink:hover {
+color: white;
+background-color: #006566;
+}
+
+.reglink:hover {
+color: #E3E4E6;
+background-color: #006566;
+}
+
+.opplink {
+color: #02095C;
+background-color: #E67F00;
+padding-top: 10px;
+padding-bottom: 10px;
+padding-left: 30px;
+padding-right: 30px;
+text-decoration: none;
+font-size: 32px;
+border-radius: 10px;
+font-family: zt-nature-regular;
+}
+
+.opplink:hover {
+color: #E3E4E6;
+background-color: #006566;
+}
+
+footer {
+background-color: #E67F00;
+padding: 20px;
+}
+
+.image-container {
+margin-top: 50px;
+}
+
+.LogoRow {
+display: flex;
+flex-direction: column;
+gap: 40px;
+justify-content: center;
+}
+
+.text {
+display: flex;
+flex-direction: row;
+}
+
+.image-container {
+display: flex;
+gap: 50px;
+align-items: center;
+justify-content: center;
+}
+
+.GameRow {
+display: flex;
+flex-direction: row;
+justify-content: center;
+margin-top: 30px;
+}
+
+.link-container {
+display: flex;
+gap: 50px;
+align-items: center;
+justify-content: center;
+}
+
+footer {
+margin-top: 50px;
+}
